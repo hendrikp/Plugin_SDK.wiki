@@ -18,7 +18,7 @@ Then start Visual Studio 2010, you can later migrate your project to whatever ve
 7. Select plugin category/type
 8. Enter your name (project will be create by default with BSD license)
 9. Click Finish
-10. 
+10. ![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
 Optional: Implement your plugin interface (sample: http://github.com/hendrikp/Plugin_Crash/blob/master/inc/IPluginCrash.h)
 11. Optional: Generally search in the open files for TODO and check if you need the stuff they say
 12. Optional: If you want to have flownodes drag the flownode file inside or create a new one (they will then be automatically registered inside CryEngine)
