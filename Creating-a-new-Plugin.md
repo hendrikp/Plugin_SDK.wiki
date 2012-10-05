@@ -1,5 +1,29 @@
-![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
+# Preparation
 
-![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto2.png)
+First install the wizard as described in the Plugin SDK readme.
 
-![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
+Then start Visual Studio 2010, you can later migrate your project to whatever version you prefer.
+
+# Creating the Plugin
+
+![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
+
+1. Select the Plugin SDK - Plugin Wizard
+2. Enter plugin name with 'Plugin_' Prefix (you can rename the directory later again, if you need to)
+3. **Select the CryEngine SDK Code directory where Plugin SDK was installed (important!)**
+4. **Uncheck "Create directory for solution" (important!)**
+5. Click OK
+
+![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto2.png)
+
+6. **Enter the first three parts of your CryEngine SDK Version (important!)**
+7. Select plugin category/type
+8. Enter your name (project will be create by default with BSD license)
+9. Click Finish
+
+# Optional further steps/routes
+![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
+10. Implement your plugin interface (sample: http://github.com/hendrikp/Plugin_Crash/blob/master/inc/IPluginCrash.h)
+11. Generally search in the open files for TODO and check if you need the stuff they say
+12. If you want to have flownodes drag the flownode file inside or create a new one (they will then be automatically registered inside CryEngine)
+
