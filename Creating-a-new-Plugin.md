@@ -23,6 +23,7 @@ Then start Visual Studio 2010, you can later migrate your project to whatever ve
 
 # Optional further steps/routes
 ![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
+
 10. Implement your plugin interface (sample: http://github.com/hendrikp/Plugin_Crash/blob/master/inc/IPluginCrash.h)
 11. Generally search in the open files for TODO and check if you need the stuff they say
 12. If you want to have flownodes drag the flownode file inside or create a new one (they will then be automatically registered inside CryEngine)
