@@ -1,3 +1,5 @@
-!(http://github.com/hendrikp/Plugin_SDK/blob/master/images/wizard_howto1.png)
+!(https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
 
-![My Unicorn](http://github.com/unicorn.png).
+!(https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto2.png)
+
+!(https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
