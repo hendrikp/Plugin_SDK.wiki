@@ -1,1 +1,3 @@
-[[Creating a new Plugin]]
+# Tutorials
+
+* [[Creating a new Plugin]]
