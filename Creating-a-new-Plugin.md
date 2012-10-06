@@ -6,11 +6,15 @@ Then start Visual Studio 2010, you can later migrate your project to whatever ve
 
 # Creating the Plugin
 
+
 ![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
+
 
 ![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto2.png)
 
+
 ![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
+
 
 1. Select the Plugin SDK - Plugin Wizard
 2. Enter plugin name with 'Plugin_' Prefix (you can rename the directory later again, if you need to)
