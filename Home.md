@@ -1,1 +1,1 @@
-Welcome to the Plugin_SDK wiki!
+[[Creating a new Plugin]]
