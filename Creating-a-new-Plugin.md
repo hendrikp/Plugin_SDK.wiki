@@ -6,6 +6,7 @@ First install the wizard as described in the Plugin SDK readme.
 
 &nbsp;&nbsp;&nbsp; ![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
 <br/>
+
 1. Select the Plugin SDK - Plugin Wizard
 2. Enter plugin name with 'Plugin_' Prefix (you can rename the directory later again, if you need to)
 3. **Select the CryEngine SDK Code directory where Plugin SDK was installed (important!)**
