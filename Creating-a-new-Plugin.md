@@ -7,13 +7,13 @@ Then start Visual Studio 2010, you can later migrate your project to whatever ve
 # Creating the Plugin
 
 a
-![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
+![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
 a
 
-![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto2.png)
+![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto2.png)
 a
 
-![](http://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
+![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
 a
 
 1. Select the Plugin SDK - Plugin Wizard
