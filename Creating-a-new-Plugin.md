@@ -1,8 +1,8 @@
-# Preparation
+## Preparation
 
 First install the wizard as described in the Plugin SDK readme.
 
-# Creating the Plugin
+## Creating the Plugin
 
 * ![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
 
