@@ -4,19 +4,19 @@ First install the wizard as described in the Plugin SDK readme.
 
 # Creating the Plugin
 
-* ![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
-
+&nbsp;&nbsp;&nbsp; ![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
+<br/>
 1. Select the Plugin SDK - Plugin Wizard
 2. Enter plugin name with 'Plugin_' Prefix (you can rename the directory later again, if you need to)
 3. **Select the CryEngine SDK Code directory where Plugin SDK was installed (important!)**
 4. **Uncheck "Create directory for solution" (important!)**
 5. Click OK
-   <br/>![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto2.png)
+   <hr/>![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto2.png)
 6. **Enter the first three parts of your CryEngine SDK Version (important!)**
 7. Select plugin category/type
 8. Enter your name (project will be create by default with BSD license)
 9. Click Finish
-   <br/>![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
+   <hr/>![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
 10. Optional: Implement your plugin interface (sample: http://github.com/hendrikp/Plugin_Crash/blob/master/inc/IPluginCrash.h)
 11. Optional: Generally search in the open files for TODO and check if you need the stuff they say
 12. Optional: If you want to have flownodes drag the flownode file inside or create a new one (they will then be automatically registered inside CryEngine)
