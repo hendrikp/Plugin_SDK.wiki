@@ -1,3 +1,5 @@
+This tutorial will guide you through the steps necessary to create a plugin using the plugin wizard.
+
 ## Preparation
 
 First install the wizard as described in the Plugin SDK readme.
