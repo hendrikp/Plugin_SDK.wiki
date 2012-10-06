@@ -13,8 +13,8 @@ Then start Visual Studio 2010, you can later migrate your project to whatever ve
 3. **Select the CryEngine SDK Code directory where Plugin SDK was installed (important!)**
 4. **Uncheck "Create directory for solution" (important!)**
 5. Click OK
-6. ![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto2.png)
-   **Enter the first three parts of your CryEngine SDK Version (important!)**
+   ![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto2.png)
+6. **Enter the first three parts of your CryEngine SDK Version (important!)**
 7. Select plugin category/type
 8. Enter your name (project will be create by default with BSD license)
 9. Click Finish
