@@ -2,12 +2,10 @@
 
 First install the wizard as described in the Plugin SDK readme.
 
-Then start Visual Studio 2010, you can later migrate your project to whatever version you prefer.
-
 # Creating the Plugin
 
+0. Start Visual Studio 2010<br/>
    ![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
-
 1. Select the Plugin SDK - Plugin Wizard
 2. Enter plugin name with 'Plugin_' Prefix (you can rename the directory later again, if you need to)
 3. **Select the CryEngine SDK Code directory where Plugin SDK was installed (important!)**
