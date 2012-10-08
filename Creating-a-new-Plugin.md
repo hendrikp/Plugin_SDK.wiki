@@ -4,6 +4,12 @@ This tutorial will guide you through the steps necessary to create a plugin usin
 
 First install the wizard as described in the Plugin SDK readme.
 
+## Things to know beforehand
+
+Choose a unique name for your plugin, each plugin must have its own name.
+
+Plugins should use their own plugin subdirectory (e.g. "C:\ce3.4.0\Bin32\Plugins\Plugin_Sample\Plugin_Sample.dll") to handle plugins with additional dependencies.
+
 ## Creating the Plugin
 
 * ![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto1.png)
