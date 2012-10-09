@@ -8,7 +8,7 @@ First install the wizard as described in the Plugin SDK readme.
 
 Choose a unique name for your plugin, each plugin must have its own name.
 
-Plugins should use their own plugin subdirectory (e.g. "C:\ce3.4.0\Bin32\Plugins\<Name>\Plugin_<Name>.dll") to handle plugins with additional dependencies.
+Plugins should use their own plugin subdirectory (e.g. C:\cryengine3_3.4.0\Bin32\Plugins\\```Name```\Plugin_```Name```.dll) to handle plugins with additional dependencies.
 
 ## Creating the Plugin
 
