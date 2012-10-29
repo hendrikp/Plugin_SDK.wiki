@@ -1,7 +1,7 @@
 Tutorials
 ---------
 
-* [[C++ Integration]]
+* [[GameDLL Integration]]
 * [[Manual Plugin Wizard Installation]]
 * [[Creating a new Plugin]]
 * [[Plugin Dependencies]]
