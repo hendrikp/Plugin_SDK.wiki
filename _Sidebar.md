@@ -3,7 +3,7 @@ Tutorials
 
 * [[Manual Plugin Wizard Installation]]
 * [[Creating a new Plugin]]
-* [[Plugin dependencies]]
+* [[Plugin Dependencies]]
 
 Misc
 ----
