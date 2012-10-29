@@ -2,7 +2,9 @@ If you don't use the current standard FreeSDK version e.g. got one of the follow
 * Newer or older FreeSDK version
 * Licensed, Custom, Educational version
 
-* If the SDK API/ABI didn't change and the version stayed the same then the plugin might be compatible (depends on the buildnr containing breaking changes or different configuration)
+You might need to build the projects again.
+
+If the SDK API/ABI didn't change and the CryEngine Version (Major,Minor,Revision) stayed the same then the plugin might be compatible (depends on the Build Version containing breaking changes or different configuration)
 
 Making the Build Compatible
 ---------------------------
