@@ -2,7 +2,7 @@ Tutorials
 ---------
 
 * [[Creating a new Plugin]]
-* [[Plugin-dependencies]]
+* [[Plugin dependencies]]
 
 Misc
 ----
