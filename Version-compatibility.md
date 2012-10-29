@@ -2,8 +2,8 @@ If you don't use the current standard FreeSDK version e.g. got one of the follow
 * Newer or older FreeSDK version
 * Licensed, Custom, Educational version
 
-You might need to build the projects again.
-
+You might need to rebuild
+-------------------------
 The build might be compatible without recompilation if the CryEngine Version (Major,Minor,Revision) stayed the same and the SDK API/ABI didn't change (depends on the Build Version containing breaking changes or different configuration)
 
 Making the Build Compatible
