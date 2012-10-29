@@ -2,15 +2,15 @@
   List one info row for all plugins
 * ```pm_listsi```
   List all registered static interfaces
-* ```pm_dump```
+* ```pm_dump <name>```
   Dump info on a specific plugins
 * ```pm_dumpall```
   Dump info on all plugins
-* ```pm_unload```
+* ```pm_unload <name>```
   Unload a specific plugin using its name. Works only limited for plugins containing resources that are in use (the CryEngine usage of those objects needs to be fully cleaned up beforehand).
 * ```pm_unloadall```
   Unload all plugins with the exception of the plugin manager. Works only limited for plugins containing resources that are in use (the CryEngine usage of those objects needs to be fully cleaned up beforehand).
-* ```pm_reload```
+* ```pm_reload <relative dll path>```
   Reload a specific plugin using its path
 * ```pm_reloadall```
   Reload all plugins
