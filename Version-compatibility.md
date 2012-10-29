@@ -4,8 +4,8 @@ If you don't use the current standard FreeSDK version e.g. got one of the follow
 
 * If the SDK API/ABI didn't change and the version stayed the same then the plugin might be compatible (depends on the buildnr containing breaking changes or different configuration)
 
-Steps to make Plugins compatible to other CryEngine Versions
-------------------------------------------------------------
+Making the Build Compatible
+---------------------------
 * Adjust the SDK version in ```#define PLUGIN_COMPILED_CDK_VERSION "3.4.0"``` in the file "Plugin_SDK\inc\IPluginBase.h"
 * Plugins might implement their own ```Check``` Method in this case you might have to adjust the versions used there to match your SDK version.
 * Call "Plugin_SDK\tools\build_all.bat" to rebuild the Plugin_SDK, all Plugins and the GameDll
