@@ -1,7 +1,7 @@
-* [Plugin SDK and Plugins](https://github.com/hendrikp/Plugin_SDK/wiki)
 
 Usage
 -----
+* [Plugin SDK and Plugins](https://github.com/hendrikp/Plugin_SDK/wiki)
 * [[CVar Commands]]
 
 Tutorials
