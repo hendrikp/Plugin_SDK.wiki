@@ -1,4 +1,3 @@
-
 C++ Integration
 ===============
 Follow these steps to integrate the Plugin SDK into your GameDLL.
