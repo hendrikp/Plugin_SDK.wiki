@@ -1,6 +1,6 @@
 Plugin SDK for CryEngine
 ------------------------
-Purpose of the Plugin SDK is to automatically load plugins without touching the CryEngine GameDll each time. Developers can use the wizard to save time when setting up plugin projects.
+Purpose of the Plugin SDK is to automatically load Plugins without modifying the GameDll. Developers can use the Wizard to save time when setting up Plugin projects.
 
 Download
 --------
