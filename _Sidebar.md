@@ -17,4 +17,4 @@ Misc
 * [[Contribution Guideline]]
 * [[Build System]]
 * [[Compilation issues]]
-* [[Version Compatiblity]]
+* [[Version Compatibility]]
