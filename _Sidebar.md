@@ -1,4 +1,4 @@
-* [Plugin SDK]([[Home]])
+* [Plugin SDK](https://github.com/hendrikp/Plugin_SDK/wiki)
 
 Usage
 -----
