@@ -1,7 +1,7 @@
+An installer is planned, until then please follow these steps.
+
 Visual Studio 2010
 ------------------
-An installer is planned, until then:
-
 * Copy the following 3 files to "Documents\Visual Studio 2010\Wizards\PluginWizard"
   * PluginWizard.vsz
   * PluginWizard.vsdir
