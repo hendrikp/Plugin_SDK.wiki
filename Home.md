@@ -2,7 +2,7 @@ Purpose of the Plugin SDK is to automatically load plugins without touching the 
 
 Download Plugin SDK
 -------------------
-* [Here on github](https://github.com/hendrikp/Plugin_SDK/downloads)
+* [Here on GitHub](https://github.com/hendrikp/Plugin_SDK/downloads)
 
 Available Plugins
 -----------------
