@@ -1,5 +1,9 @@
 Purpose of the Plugin SDK is to automatically load plugins without touching the GameDll each time. Developers can use the wizard to save time when setting up plugin projects.
 
+Download Plugin SDK
+-------------------
+* [Here on github](https://github.com/hendrikp/Plugin_SDK/downloads)
+
 Available Plugins
 -----------------
 * [CryMono](http://crymono.inkdev.net/) - Brings the power of .NET into the world of CryEngine
