@@ -1,5 +1,5 @@
-Installing the Visual Studio 2010 Plugin Wizard
------------------------------------------------
+Visual Studio 2010
+------------------
 An installer is planned, until then:
 
 * Copy the following 3 files to "Documents\Visual Studio 2010\Wizards\PluginWizard"
@@ -17,3 +17,7 @@ An installer is planned, until then:
   * the project name shouldn't contain "Plugin" as this will be added automatically
   * untick the checkbox to create solution directory
   * only create projects in the Code directory e.g. "C:\cryengine3_3.4.0\Code"
+
+Visual Studio 2012
+------------------
+For now create the Project in Visual Studio 2010 and then update it.
