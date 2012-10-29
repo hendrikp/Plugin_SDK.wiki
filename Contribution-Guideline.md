@@ -1,4 +1,4 @@
-I'm always searching for help, so if you find this or one of the other plugins interesting and you have a time on your hand then don't hesitate to contact me to discuss ;)
+I'm always searching for help, so if you find this or one of the other plugins interesting and you have time on your hand then don't hesitate to contact me to discuss ;)
 
 Process
 -------
