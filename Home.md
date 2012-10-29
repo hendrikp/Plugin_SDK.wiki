@@ -1,4 +1,20 @@
-Also read:
+Available Plugins
+-----------------
+* [CryMono](http://crymono.inkdev.net/) - Brings the power of .NET into the world of CryEngine
+* [Plugin_Videoplayer](https://github.com/hendrikp/Plugin_Videoplayer) - Videoplayer for 2D screen and 3D objects using WebM format
+* [Plugin_OSC](https://github.com/hendrikp/Plugin_OSC) - [Open Sound Control](http://opensoundcontrol.org/) protocol support for integrating external applications / sound hardware
+* [Plugin_Flite](https://github.com/hendrikp/Plugin_Flite) - Provides Text to Speech
+* [Plugin_D3D](https://github.com/hendrikp/Plugin_D3D) - Exposes Direct3D 9 and 11 functionality, also access to the renderthread
+* [Plugin_Crash](https://github.com/hendrikp/Plugin_Crash) - Crashes the process and serves as sample plugin
 
+Work in Progress Plugins
+------------------------
+* [Oohh](https://github.com/CapsAdmin/oohh) - Advanced Lua scripting, featuring various builtin libraries (like Garry's Mod)
+* Plugin_Camera - Advanced configurable camera system (Third Person, Stategy/Top, Side-Scroller, Static, whatever)
+* Plugin_Signaler - Transmit information/events between different flowgraphs
+* [AwesomiumForCryEngine3](https://github.com/darman96/AwesomiumForCryEngine3) - Create HTML5 UIs or simply surf the web ingame
+
+Also Read
+-----------------
 * [Plugin SDK Readme](https://github.com/hendrikp/Plugin_SDK/blob/master/readme.md)
 * The Readme of the Plugin you need help to
