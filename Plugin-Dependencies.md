@@ -14,7 +14,7 @@ The Plugin SDK can handle dependencies for you, but you need to define some func
   * Please note the difference between safeGet and safeUse, one does add a reference. For Check we don't want that, so we use ```safeGetPluginConcreteInterface```.
     
 ```C++
-   bool CheckDependencies() const
+   bool CPluginSample::CheckDependencies() const
    {
        bool bRet = CPluginBase::CheckDependencies();
 
