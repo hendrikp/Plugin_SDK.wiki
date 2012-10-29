@@ -1,3 +1,5 @@
+* [Plugin SDK]([[Home]])
+
 Usage
 -----
 * [[CVar Commands]]
