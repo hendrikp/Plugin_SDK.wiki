@@ -5,8 +5,8 @@
 * Push to the branch (`git push origin my_PluginSDK`)
 * Open a Pull Request
 
-Things to think remember
-------------------------
+Things to remember
+------------------
 * Change as little as possible to have the effect you want
 * Discuss major/version changes beforehand
 * Update the doxygen documentation
