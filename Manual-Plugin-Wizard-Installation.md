@@ -1,4 +1,4 @@
-An installer is also available, but if you run into problems use these steps.
+An installer is also available, but if you run into problems follow these steps.
 
 Visual Studio 2010
 ------------------
