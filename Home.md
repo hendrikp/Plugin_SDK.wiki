@@ -1,5 +1,7 @@
-Plugin SDK for CryEngine
-------------------------
+![Plugin SDK](http://hendrikp.github.com/Plugin_SDK/images/PluginSDK_Logo_Inverted.png)
+
+Plugin System and Wizard for CryEngine
+--------------------------------------
 Purpose of the Plugin SDK is to automatically load Plugins without modifying the GameDll. Developers can use the Wizard to save time when setting up Plugin projects.
 
 Download
