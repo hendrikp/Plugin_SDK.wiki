@@ -1,4 +1,4 @@
-An installer is planned, until then please follow these steps.
+An installer is also available, but if you run into problems use these steps.
 
 Visual Studio 2010
 ------------------
