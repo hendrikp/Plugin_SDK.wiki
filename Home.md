@@ -16,6 +16,7 @@ Available Plugins
 * [Plugin_Flite](https://github.com/hendrikp/Plugin_Flite) - Provides Text to Speech
 * [Plugin_D3D](https://github.com/hendrikp/Plugin_D3D) - Exposes Direct3D 9 and 11 functionality, also access to the renderthread
 * [Plugin_Crash](https://github.com/hendrikp/Plugin_Crash) - Crashes the process and serves as sample plugin
+* [Plugin_Joystick](https://github.com/hendrikp/Plugin_Joystick) - Adds Joystick as Flownode Input node - Ported from FGPS
 
 Work in Progress Plugins
 ------------------------
