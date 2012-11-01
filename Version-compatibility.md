@@ -11,3 +11,7 @@ Making the Build Compatible
 * Adjust the SDK version in ```#define PLUGIN_COMPILED_CDK_VERSION "3.4.0"``` in the file ```Plugin_SDK\inc\IPluginBase.h```
 * Plugins might implement their own ```Check``` Method in this case you might have to adjust the versions used there to match your SDK version.
 * Call ```Plugin_SDK\tools\build_all.bat``` to rebuild the Plugin_SDK, all Plugins and the GameDll
+
+Flownodes from FGPS
+===================
+If you miss a Flownode from FGPS then it is probably already in the normal CryEngine, if not then it can be ported easily using the Plugin SDK. To see how it can be done have a look at [Plugin_Joystick](https://github.com/hendrikp/Plugin_Joystick) which was ported.
