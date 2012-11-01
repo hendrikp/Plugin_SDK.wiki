@@ -18,6 +18,8 @@ Available Plugins
 * [Plugin_Crash](https://github.com/hendrikp/Plugin_Crash) - Crashes the process and serves as sample plugin
 * [Plugin_Joystick](https://github.com/hendrikp/Plugin_Joystick) - Adds Joystick as Flownode Input node - Ported from FGPS
 
+If you miss a Flownode you knew previously from FGPS in this List then it is probably already in the normal FreeSDK release, if not then it can be ported easily using the Plugin SDK.
+
 Work in Progress Plugins
 ------------------------
 * [Oohh](https://github.com/CapsAdmin/oohh) - Advanced Lua scripting, featuring various builtin libraries (like Garry's Mod)
