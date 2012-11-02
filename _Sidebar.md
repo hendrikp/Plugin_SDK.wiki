@@ -5,7 +5,6 @@ Usage
 
 Tutorials
 ---------
-
 * [[GameDLL Integration]]
 * [[Manual Plugin Wizard Installation]]
 * [[Creating a new Plugin]]
@@ -13,7 +12,6 @@ Tutorials
 
 Misc
 ----
-
 * [[Contribution Guideline]]
 * [[Build System]]
 * [[Compilation issues]]
