@@ -10,7 +10,7 @@ First install the wizard as described in the Plugin SDK readme.
 
 * Plugins should use their own plugin subdirectory (e.g. C:\cryengine3_3.4.0\Bin32\Plugins\\```Name```\Plugin_```Name```.dll) to handle plugins with additional dependencies.
 
-* Plugin DLL Files can not be in pak files.
+* Plugin DLL files can not be in pak files.
 
 ## Creating the Plugin
 
