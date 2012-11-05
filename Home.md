@@ -20,6 +20,8 @@ Available Plugins
 
 If you miss a Flownode from FGPS in this list then it is probably already in the normal CryEngine, if not then it can be ported easily using the Plugin SDK.
 
+If you developed a new Plugin or are in the progress of creating one then let me know so I can list it here.
+
 Work in Progress Plugins
 ------------------------
 * [Plugin_Camera](https://github.com/hendrikp/Plugin_Camera) - Advanced configurable camera system (Third Person, Stategy/Top, Side-Scroller, Static, whatever)
