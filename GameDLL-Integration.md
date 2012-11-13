@@ -62,3 +62,20 @@ Modify CryEngine GameDLL Source Files
 ```C++
     PLUGIN_SDK_WINPROC_INJECTOR(LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam))
 ```
+
+### Additionally starting with Plugin SDK 1.1 
+* Inside the CryGame Project (Solution Explorer)
+  Open the following File: Game Files / Game.cpp
+* Add behind the existing includes the following:
+
+```C++
+    #include <IPluginManager_impl.h>
+```
+
+* Find the function CGame::RegisterGameFlowNodes
+* Add at the end of the function the following:
+
+```C++
+        PluginManager::RegisterPluginFlownodes();
+    } // <--
+```
