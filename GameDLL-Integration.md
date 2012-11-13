@@ -27,8 +27,8 @@ Compiler Settings
 
 Modify CryEngine GameDLL Source Files
 -------------------------------------
-* Inside the CryGame Project (Solution Explorer)
-  Open the following File: Startup Files / GameStartup.cpp
+* Inside the CryGame project (Solution Explorer)
+  open the following file: "Startup Files / GameStartup.cpp"
 * Add behind the existing includes the following:
 
 ```C++
@@ -64,8 +64,8 @@ Modify CryEngine GameDLL Source Files
 ```
 
 ### Additionally starting with Plugin SDK 1.1 
-* Inside the CryGame Project (Solution Explorer)
-  Open the following File: Game Files / Game.cpp
+* Inside the CryGame project (Solution Explorer)
+  open the following file: "Game Files / Game.cpp"
 * Add behind the existing includes the following:
 
 ```C++
