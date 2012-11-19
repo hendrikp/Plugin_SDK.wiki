@@ -2,7 +2,7 @@ This tutorial will guide you through the steps necessary to create a plugin usin
 
 ## Preparation
 
-First install the wizard as described in the Plugin SDK readme.
+First install the Plugin SDK with wizard to the CryEngine root directory you want to use the Plugin from (e.g. C:\cryengine3_3.4.0). Please note this path as sample for the next steps, to use the correct paths is extremely important for the wizard to work. The installer will warn you when you select the wrong path but the wizard will not.
 
 ## Things to know beforehand
 
