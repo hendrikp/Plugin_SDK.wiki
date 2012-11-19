@@ -27,7 +27,12 @@ First install the wizard as described in the Plugin SDK readme.
 8. Enter your name (project will be create by default with BSD license)
 9. Click Finish
    <br/><br/><hr/><br/>![](https://raw.github.com/hendrikp/Plugin_SDK/master/images/wizard_howto3.png)
-10. Optional: Implement your plugin interface (sample: http://github.com/hendrikp/Plugin_Crash/blob/master/inc/IPluginCrash.h)
-11. Optional: Generally search in the open files for TODO and check if you need the stuff they say
-12. Optional: If you want to have flownodes drag the flownode file inside or create a new one (they will then be automatically registered inside CryEngine)
+10. **Optional**: Implement your plugin interface (sample: http://github.com/hendrikp/Plugin_Crash/blob/master/inc/IPluginCrash.h)
+11. **Optional**: Generally search in the open files for TODO and check if you need the stuff they say
+12. **Optional**: If you want to have flownodes drag the flownode file inside the project or create a new one (they will then be automatically registered inside CryEngine)
 
+## Creating a Plugin Installer
+
+* The wizard automatically generates an [NSIS installer](http://nsis.sourceforge.net/Main_Page) that fits most Plugins
+* If you have more files then the 2 Plugin DLLs then you need to extend the installer
+* To build the installer you have to install NSIS
