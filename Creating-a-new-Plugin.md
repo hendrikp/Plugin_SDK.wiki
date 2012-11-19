@@ -35,4 +35,4 @@ First install the wizard as described in the Plugin SDK readme.
 
 * The wizard automatically generates an [NSIS installer](http://nsis.sourceforge.net/Main_Page) that fits most Plugins
 * If you have more files then the 2 Plugin DLLs then you need to extend the installer
-* To build the installer you have to install NSIS
+* To build the installer you have to install [NSIS](http://nsis.sourceforge.net/Main_Page)
