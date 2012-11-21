@@ -57,7 +57,7 @@ Modify CryEngine GameDLL Source Files
     LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam)
 ```
 
-* with the following:
+* with the following (ignore all intellisense warnings it fails for macros):
 
 ```C++
     PLUGIN_SDK_WINPROC_INJECTOR(LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam))
