@@ -2,7 +2,7 @@ If you don't use the current standard FreeSDK version e.g. got one of the follow
 * Newer or older FreeSDK version
 * Licensed, Custom, Educational, Realtime Immersion version
 
-For some Interface changes preprocessor macros where added to keep compatiblity, but probably it could happen that you need to make minor changes to reflect your CryEngines CryCommon Interface APIs.
+For some Interface changes preprocessor macros where added to keep compatiblity, but it could happen that you need to make minor changes to reflect your versions CryEngines CryCommon Interface APIs.
 
 When do I need to rebuild?
 --------------------------
