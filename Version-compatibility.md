@@ -1,6 +1,6 @@
 If you don't use the current standard FreeSDK version e.g. got one of the following:
 * Newer or older FreeSDK version
-* Licensed, Custom, Educational version
+* Licensed, Custom, Educational, Realtime Immersion version
 
 When do I need to rebuild?
 --------------------------
