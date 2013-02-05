@@ -2,7 +2,7 @@ If you don't use the current standard FreeSDK version e.g. got one of the follow
 * Newer or older FreeSDK version
 * Licensed, Custom, Educational, Realtime Immersion version
 
-For some Interface changes preprocessor macros where added to keep compatiblity, but it could happen that you need to make minor changes to reflect your versions CryEngines CryCommon Interface APIs.
+For some Interface changes preprocessor macros where added to keep compatibility, but it could happen that you need to make minor changes to reflect your versions CryEngines CryCommon Interface APIs.
 
 When do I need to rebuild?
 --------------------------
@@ -10,7 +10,7 @@ The build might be compatible without recompilation if the CryEngine Version (Ma
 
 Making the Build Compatible
 ---------------------------
-* Adjust the SDK version in ```#define PLUGIN_COMPILED_CDK_VERSION "3.4.0"``` in the file ```Plugin_SDK\inc\IPluginBase.h```
+* Adjust the SDK version in ```#define PLUGIN_COMPILED_CDK_VERSION "X.X.X"``` in the file ```Plugin_SDK\inc\CDKVersion.h```
 * Plugins might implement their own ```Check``` Method in this case you might have to adjust the versions used there to match your SDK version.
 * Call ```Plugin_SDK\tools\build_all.bat``` to rebuild the Plugin_SDK, all Plugins and the GameDll
 
