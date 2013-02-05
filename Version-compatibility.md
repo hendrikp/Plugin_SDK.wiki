@@ -1,6 +1,6 @@
 If you don't use the current standard FreeSDK version e.g. got one of the following:
 * Newer or older FreeSDK version
-* Licensed, Custom, Educational, Realtime Immersion version
+* Licensed, Custom, Educational or Realtime Immersion version
 
 For some Interface changes preprocessor macros where added to keep compatibility, but it could happen that you need to make minor changes to reflect your versions CryEngines CryCommon Interface APIs.
 
