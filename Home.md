@@ -12,6 +12,7 @@ Available Plugins
 -----------------
 * [CryMono](http://crymono.inkdev.net/) - Brings the power of .NET into the world of CryEngine
 * [Plugin_Videoplayer](https://github.com/hendrikp/Plugin_Videoplayer) - Videoplayer for 2D screen and 3D objects using WebM format
+* [CoherentUI](https://github.com/CoherentLabs/CoherentUI_CryEngine3) - User Interface middleware for games (Game developers and UI artists can use standard modern HTML, CSS, and JavaScript to create game interface and interaction)
 * [Plugin_OSC](https://github.com/hendrikp/Plugin_OSC) - [Open Sound Control](http://opensoundcontrol.org/) protocol support for integrating external applications / sound hardware
 * [Plugin_Flite](https://github.com/hendrikp/Plugin_Flite) - Provides Text to Speech
 * [Plugin_D3D](https://github.com/hendrikp/Plugin_D3D) - Exposes Direct3D 9 and 11 functionality, also access to the renderthread
