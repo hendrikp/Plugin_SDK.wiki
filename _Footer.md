@@ -1,1 +1,1 @@
-[Homepage](http://hendrikp.github.com/Plugin_SDK) | [CryDev Thread](http://www.crydev.net/viewtopic.php?f=314&t=101119) | [Download](https://github.com/hendrikp/Plugin_SDK/downloads)
+[Homepage](http://hendrikp.github.com/Plugin_SDK) | [CryDev Thread](http://www.crydev.net/viewtopic.php?f=314&t=101119) | [Download](https://bintray.com/pkg/show/general/hendrikpolczyn/CryEngine-Plugins/Plugin_SDK)

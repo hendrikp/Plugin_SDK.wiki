@@ -6,7 +6,7 @@ Purpose of the Plugin SDK is to automatically load Plugins without modifying the
 
 Download
 --------
-* [Here on GitHub](https://github.com/hendrikp/Plugin_SDK/downloads)
+* [On Bintray](https://bintray.com/pkg/show/general/hendrikpolczyn/CryEngine-Plugins/Plugin_SDK)
 
 Available Plugins
 -----------------
