@@ -17,8 +17,10 @@
 * ```pm_delaycancel <filter>```<br/>
   Cancels delayed commands
   * Filter delayed group to cancel (string)
+
 ## Dangerous Commands (only for test purposes)
 Works only limited for plugins containing resources that are in use (the CryEngine usage of those objects needs to be fully cleaned up beforehand). At the moment this wont work at all for Plugins registering Flownodes, Game Objects and other stuff that can't be unregistered in CryEngine. If it works then you where lucky.
+
 * ```pm_unload <name>```<br/>
   Unload a specific plugin using its name.
 * ```pm_unloadall```<br/>
