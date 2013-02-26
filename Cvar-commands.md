@@ -6,14 +6,6 @@
   Dump info on a specific plugins
 * ```pm_dumpall```<br/>
   Dump info on all plugins
-* ```pm_unload <name>```<br/>
-  Unload a specific plugin using its name.<br/> Works only limited for plugins containing resources that are in use (the CryEngine usage of those objects needs to be fully cleaned up beforehand).
-* ```pm_unloadall```<br/>
-  Unload all plugins with the exception of the plugin manager.<br/> Works only limited for plugins containing resources that are in use (the CryEngine usage of those objects needs to be fully cleaned up beforehand).
-* ```pm_reload <relative dll path>```<br/>
-  Reload a specific plugin using its path
-* ```pm_reloadall```<br/>
-  Reload all plugins
 * ```pm_delay <filter> <type> <amount> <commands...>```<br/>
   Delays a command
   * Filter to group delays (string)
@@ -25,3 +17,13 @@
 * ```pm_delaycancel <filter>```<br/>
   Cancels delayed commands
   * Filter delayed group to cancel (string)
+## Dangerous Commands (only for test purposes)
+Works only limited for plugins containing resources that are in use (the CryEngine usage of those objects needs to be fully cleaned up beforehand). At the moment this wont work at all for Plugins registering Flownodes, Game Objects and other stuff that can't be unregistered in CryEngine. If it works then you where lucky.
+* ```pm_unload <name>```<br/>
+  Unload a specific plugin using its name.
+* ```pm_unloadall```<br/>
+  Unload all plugins with the exception of the plugin manager.
+* ```pm_reload <relative dll path>```<br/>
+  Reload a specific plugin using its path
+* ```pm_reloadall```<br/>
+  Reload all plugins
