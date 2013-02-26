@@ -26,6 +26,6 @@ Works only limited for plugins containing resources that are in use (the CryEngi
 * ```pm_unloadall```<br/>
   Unload all plugins with the exception of the plugin manager.
 * ```pm_reload <relative dll path>```<br/>
-  Reload a specific plugin using its path
+  Reload a specific plugin using its path (Not dangerous if Plugin was not loaded before)
 * ```pm_reloadall```<br/>
   Reload all plugins
