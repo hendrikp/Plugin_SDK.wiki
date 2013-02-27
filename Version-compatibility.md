@@ -17,3 +17,5 @@ Making the Build Compatible
 Old Flownodes from FGPS
 =======================
 If you miss a Flownode from FGPS then it is probably already in the normal CryEngine, if not then it can be ported easily using the Plugin SDK. To see how it can be done have a look at [Plugin_Joystick](https://github.com/hendrikp/Plugin_Joystick) which was ported.
+
+See this video tutorial on regarding this: http://www.youtube.com/watch?v=SWluu3uZvZk
