@@ -10,7 +10,7 @@ The build might be compatible without recompilation if the CryEngine Version (Ma
 
 Making the Build Compatible
 ---------------------------
-* Adjust the SDK version in ```#define PLUGIN_COMPILED_CDK_VERSION "X.X.X"``` in the file ```Plugin_SDK\inc\CDKVersion.h```
+* The SDK version should be automatically determined as prebuilt event via the file ```Plugin_SDK\inc\CDKVersion.h``` (determine_cdkversion.bat) and should then be defined as ```#define PLUGIN_COMPILED_CDK_VERSION "X.X.X"``` 
 * Plugins might implement their own ```Check``` Method in this case you might have to adjust the versions used there to match your SDK version.
 * Call ```Plugin_SDK\tools\build_all.bat``` to rebuild the Plugin_SDK, all Plugins and the GameDll
 
