@@ -62,8 +62,6 @@ Modify CryEngine GameDLL Source Files
 ```C++
     PLUGIN_SDK_WINPROC_INJECTOR(LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam))
 ```
-
-### Additionally starting with Plugin SDK 1.1 
 * Inside the CryGame project (Solution Explorer)
   open the following file: "Game Files / Game.cpp"
 * Add behind the existing includes the following:
