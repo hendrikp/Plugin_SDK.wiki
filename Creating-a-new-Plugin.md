@@ -1,6 +1,6 @@
 This tutorial will guide you through the steps necessary to create a plugin using the plugin wizard.
 
-Also see my video tutorial series on this: [Youtube](http://www.youtube.com/watch?feature=player_embedded&v=W7wHus-bunk)
+Also see my video tutorial series on [Youtube](http://www.youtube.com/watch?feature=player_embedded&v=W7wHus-bunk)
 
 ## Preparation
 
