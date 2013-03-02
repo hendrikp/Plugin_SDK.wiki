@@ -9,7 +9,7 @@ Repository Setup
 * or if you already have git installed
 
 ```
-    git clone https://github.com/hendrikp/Plugin_SDK.git
+git clone https://github.com/hendrikp/Plugin_SDK.git
 ```
 
 Compiler Settings
@@ -20,7 +20,7 @@ Compiler Settings
 * Add to C/C++ -> General -> Additional Include Directories:
 
 ```
-    ;$(SolutionDir)..\Plugin_SDK\inc
+;$(SolutionDir)..\Plugin_SDK\inc
 ```
 
 * Apply those properties and close the dialog
@@ -32,29 +32,29 @@ Modify CryEngine GameDLL Source Files
 * Add behind the existing includes the following:
 
 ```C++
-    #include <IPluginManager_impl.h>
+#include <IPluginManager_impl.h>
 ```
 
 * Find the function CGameStartup::Init
 * Add in the middle of the function (before ```REGISTER_COMMAND("g_loadMod", RequestLoadMod,VF_NULL,"");```) the following:
 
 ```C++
-	PluginManager::InitPluginManager(startupParams);
-	PluginManager::InitPluginsBeforeFramework();
-    REGISTER_COMMAND("g_loadMod", RequestLoadMod,VF_NULL,""); // <--
+PluginManager::InitPluginManager(startupParams);
+PluginManager::InitPluginsBeforeFramework();
+REGISTER_COMMAND("g_loadMod", RequestLoadMod,VF_NULL,""); // <--
 ```
 
 * Add at the end of the function (before ```return pOut;```) the following:
 
 ```C++
-    PluginManager::InitPluginsLast();
-    return pOut; // <--
+PluginManager::InitPluginsLast();
+return pOut; // <--
 ```
 
 * Replace the line **(its important you don't add semicolons or braces)**
 
 ```C++
-    LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam)
+LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam)
 ```
 
 * with the following (ignore all intellisense warnings it fails for macros):
@@ -77,13 +77,13 @@ PLUGIN_SDK_WINPROC_INJECTOR(LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UI
 * Add behind the existing includes the following:
 
 ```C++
-    #include <IPluginManager_impl.h>
+#include <IPluginManager_impl.h>
 ```
 
 * Find the function CGame::RegisterGameFlowNodes
 * Add at the end of the function the following:
 
 ```C++
-        PluginManager::RegisterPluginFlownodes();
-    } // <--
+    PluginManager::RegisterPluginFlownodes();
+} // <--
 ```
