@@ -60,8 +60,18 @@ Modify CryEngine GameDLL Source Files
 * with the following (ignore all intellisense warnings it fails for macros):
 
 ```C++
-    PLUGIN_SDK_WINPROC_INJECTOR(LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam))
+PLUGIN_SDK_WINPROC_INJECTOR(LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam))
 ```
+
+* starting with FreeSDK 3.4.5 add:
+
+```C++
+PLUGIN_SDK_WINPROC_INJECTOR(LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam))
+{
+    static int m_lastMoveX = 0;
+    static int m_lastMoveY = 0;
+```
+
 * Inside the CryGame project (Solution Explorer)
   open the following file: "Game Files / Game.cpp"
 * Add behind the existing includes the following:
