@@ -30,6 +30,8 @@ Work in Progress Plugins
 * [CryMono](http://crymono.inkdev.net/) - Brings the power of .NET into the world of CryEngine
 * [AwesomiumForCryEngine3](https://github.com/darman96/AwesomiumForCryEngine3) - Create HTML5 UIs or simply surf the web ingame
 
+Those plugins require additional work and are either not released as binary or require further configuration in the form of sourcecode modifications.
+
 Also Read
 ---------
 * [Plugin SDK Readme](https://github.com/hendrikp/Plugin_SDK/blob/master/readme.md)
