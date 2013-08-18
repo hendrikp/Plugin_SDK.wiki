@@ -18,6 +18,7 @@ Available Plugins
 * [Plugin_Crash](https://github.com/hendrikp/Plugin_Crash) - Crashes the process and serves as sample plugin
 * [Plugin_Joystick](https://github.com/hendrikp/Plugin_Joystick) - Adds Joystick as Flownode Input node - Ported from FGPS
 * [Plugin_VariousStuff](https://github.com/hendrikp/Plugin_VariousStuff) - Various Stuff from Tutorial Series (ValueChannel, ValueTransform, TCP)
+* [Plugin_Shroud](http://www.cloak-works.com/) - Cloth simulation plugin for [Shroud by CloakWorks](ask at http://www.cloak-works.com/)
 
 If you miss a Flownode from FGPS in this list then it is probably already in the normal CryEngine, if not then it can be ported easily using the Plugin SDK.
 
@@ -25,7 +26,6 @@ If you developed a new Plugin or are in the progress of creating one then let me
 
 Work in Progress Plugins
 ------------------------
-* [Plugin_Shroud]() - Cloth simulation plugin for [Shroud by CloakWorks](http://www.cloak-works.com/)
 * [CoherentUI](https://github.com/CoherentLabs/CoherentUI_CryEngine3) - User Interface middleware for games (Game developers and UI artists can use standard modern HTML, CSS, and JavaScript to create game interface and interaction) from [Coherent Labs](http://coherent-labs.com/)
 * [Plugin_Camera](https://github.com/hendrikp/Plugin_Camera) - Advanced configurable camera system (Third Person, Stategy/Top, Side-Scroller, Static, whatever)
 * [Oohh](https://github.com/CapsAdmin/oohh) - Advanced Lua scripting, featuring various builtin libraries (like Garry's Mod) - Probably will never be finished its just a test environment
