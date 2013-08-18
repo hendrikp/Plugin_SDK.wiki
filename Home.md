@@ -12,7 +12,8 @@ Available Plugins
 -----------------
 * [Plugin_Videoplayer](https://github.com/hendrikp/Plugin_Videoplayer) - Videoplayer for 2D screen and 3D objects using WebM format
 * [Plugin_OSC](https://github.com/hendrikp/Plugin_OSC) - [Open Sound Control](http://opensoundcontrol.org/) protocol support for integrating external applications / sound hardware
-* [Plugin_Flite](https://github.com/hendrikp/Plugin_Flite) - Provides Text to Speech
+* [Plugin_Flite](https://github.com/hendrikp/Plugin_Flite) - Provides Speech synthesis/Lipsync
+* [Plugin_Animation](https://github.com/hendrikp/Plugin_Animation) - Provides Bone Control/Morph Control/Lipsync
 * [Plugin_D3D](https://github.com/hendrikp/Plugin_D3D) - Exposes Direct3D 9 and 11 functionality, also access to the renderthread
 * [Plugin_Crash](https://github.com/hendrikp/Plugin_Crash) - Crashes the process and serves as sample plugin
 * [Plugin_Joystick](https://github.com/hendrikp/Plugin_Joystick) - Adds Joystick as Flownode Input node - Ported from FGPS
