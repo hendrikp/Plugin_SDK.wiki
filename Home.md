@@ -28,11 +28,17 @@ Work in Progress Plugins
 ------------------------
 * [CoherentUI](https://github.com/CoherentLabs/CoherentUI_CryEngine3) - User Interface middleware for games (Game developers and UI artists can use standard modern HTML, CSS, and JavaScript to create game interface and interaction) from [Coherent Labs](http://coherent-labs.com/)
 * [Plugin_Camera](https://github.com/hendrikp/Plugin_Camera) - Advanced configurable camera system (Third Person, Stategy/Top, Side-Scroller, Static, whatever)
-* [Oohh](https://github.com/CapsAdmin/oohh) - Advanced Lua scripting, featuring various builtin libraries (like Garry's Mod) - Probably will never be finished its just a test environment
 * [CryMono](http://crymono.inkdev.net/) - Brings the power of .NET into the world of CryEngine
 * [AwesomiumForCryEngine3](https://github.com/darman96/AwesomiumForCryEngine3) - Create HTML5 UIs or simply surf the web ingame
 
 Those plugins require additional work and are either not released as binary or require further configuration in the form of source code modifications.
+
+More cool CryEngine projects
+----------------------------
+* [CryBlend](https://github.com/travnick/CryBlend) - Blender Exporter
+* [Oohh](https://github.com/CapsAdmin/oohh) - Advanced Lua scripting, featuring various builtin libraries (like Garry's Mod)
+* [Minimal CryGame.dll](https://code.google.com/p/bare-minimum-cryengine3) - Minimal CryGame implementation
+* [Toolbox](https://github.com/inkdev/Toolbox) - Custom Sandbox Editor
 
 Also Read
 ---------
