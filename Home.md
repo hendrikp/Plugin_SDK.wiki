@@ -31,6 +31,7 @@ Work in Progress Plugins
 * [Plugin_Camera](https://github.com/hendrikp/Plugin_Camera) - Advanced configurable camera system (Third Person, Stategy/Top, Side-Scroller, Static, whatever)
 * [CryMono](http://crymono.inkdev.net/) - Brings the power of .NET into the world of CryEngine
 * [AwesomiumForCryEngine3](https://github.com/darman96/AwesomiumForCryEngine3) - Create HTML5 UIs or simply surf the web ingame
+* [OculusRift_Plugin](http://www.crydev.net/viewtopic.php?f=311&t=113549) - Support for the Oculus
 
 Those plugins require additional work and are either not released as binary or require further configuration in the form of source code modifications.
 
