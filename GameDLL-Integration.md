@@ -28,7 +28,7 @@ Compiler Settings
 Modify CryEngine GameDLL Source Files
 -------------------------------------
 * Inside the CryGame project (Solution Explorer)
-  open the following file: "Startup Files / GameStartup.cpp"
+  open the following file: **"Startup Files / GameStartup.cpp"**
 * Add behind the existing includes the following:
 
 ```C++
@@ -51,29 +51,8 @@ PluginManager::InitPluginsLast();
 return pOut; // <--
 ```
 
-* Replace the line **(its important you don't add semicolons or braces)**
-
-```C++
-LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam)
-```
-
-* with the following (ignore all intellisense warnings it fails for macros):
-
-```C++
-PLUGIN_SDK_WINPROC_INJECTOR(LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam))
-```
-
-* starting with FreeSDK 3.4.5 use instead:
-
-```C++
-PLUGIN_SDK_WINPROC_INJECTOR(LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam))
-{
-    static int m_lastMoveX = 0;
-    static int m_lastMoveY = 0;
-```
-
 * Inside the CryGame project (Solution Explorer)
-  open the following file: "Game Files / Game.cpp"
+  open the following file: **"Game Files / Game.cpp"** 
 * Add behind the existing includes the following:
 
 ```C++
@@ -87,3 +66,7 @@ PLUGIN_SDK_WINPROC_INJECTOR(LRESULT CALLBACK CGameStartup::WndProc(HWND hWnd, UI
     PluginManager::RegisterPluginFlownodes();
 } // <--
 ```
+
+Optional Steps
+--------------
+* If you want to use the WinProc Injector to query or block window messages the game receives follow this guide: [[GameDLL Integration Winproc Injector]] (atm no plugin is using this, but its integrated in the prebuilt version)
