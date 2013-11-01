@@ -1,6 +1,6 @@
 Modify CryEngine GameDLL Source Files
 -------------------------------------
-* Inside the CryGame project (Solution Explorer)
+* Inside the CryGame/CryGameSDK project (Solution Explorer)
   open the following file: **"Startup Files / GameStartup.cpp"**
 
 * Replace the line **(its important you don't add semicolons or braces)**
