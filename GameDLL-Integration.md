@@ -15,7 +15,7 @@ git clone https://github.com/hendrikp/Plugin_SDK.git
 Compiler Settings
 -----------------
 * Open the Solution CryEngine_GameCodeOnly.sln
-* Open CryGame Properties
+* Open CryGame/CryGameSDK Properties
 * Set the Dropdowns to All Configurations, All Platforms
 * Add to C/C++ -> General -> Additional Include Directories:
 
