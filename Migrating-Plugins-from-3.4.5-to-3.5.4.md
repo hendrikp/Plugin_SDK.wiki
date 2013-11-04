@@ -1,6 +1,6 @@
 ### General
 In general make sure to use the latest Plugin SDK version. Some of the CryEngine CryCommon APIs changed, i can't explain all those changes here. This is a guide focusing on the plugin related changes.
-* **follow the _updated_ GameDll Integration Guide**
+* **follow the _updated_ [[GameDLL Integration]] Guide**
 
 ### MAX_PLAYER_LIMIT Error:
 * Search in all your header/source files where ```Game.h``` or ```G2FlowBaseNode.h``` is included.
