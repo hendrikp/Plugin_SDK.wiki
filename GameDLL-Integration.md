@@ -32,7 +32,7 @@ Modify CryEngine GameDLL Source Files
 #include <IPluginManager_impl.h>
 ```
 
-* Find the function CGameStartup::Init
+* Find the function ```CGameStartup::Init```
 * Add in the middle of the function (before ```if (!m_pFramework->CompleteInit())```) the following:
 ```C++
 PluginManager::InitPluginManager(startupParams);
@@ -58,7 +58,7 @@ return pOut; // <--
 #include <IPluginManager_impl.h>
 ```
 
-* Find the function CGame::RegisterGameFlowNodes
+* Find the function ```CGame::RegisterGameFlowNodes```
 * Add at the end of the function the following:
 ```C++
     PluginManager::RegisterPluginFlownodes();
