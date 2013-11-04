@@ -13,7 +13,6 @@ In general make sure to use the latest Plugin SDK version. Some of the CryEngine
 ### MAX_PLAYER_LIMIT Error:
 * Search in all your header/source files where ```Game.h``` or ```G2FlowBaseNode.h``` is included.
 * Make sure to move your plugin header include in front of the original include:
-
 ```C++
 #include <StdAfx.h>
 #include <CPlugin______.h> //<!--
@@ -22,7 +21,6 @@ In general make sure to use the latest Plugin SDK version. Some of the CryEngine
 
 #include <Game.h>
 ```
-
 ```C++
 #include <IPluginBase.h> // <!---
 #include <Game.h>
