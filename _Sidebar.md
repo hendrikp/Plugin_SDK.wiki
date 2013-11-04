@@ -16,5 +16,5 @@ Misc
 * [[Contribution Guideline]]
 * [[Build System]]
 * [[Compilation issues]]
-  * [[Migration 3.4.X to 3.5.X]
+  * [[Migration 3.4.X to 3.5.X]]
 * [[Version Compatibility]]
