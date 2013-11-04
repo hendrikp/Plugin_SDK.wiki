@@ -15,4 +15,5 @@ Misc
 * [[Contribution Guideline]]
 * [[Build System]]
 * [[Compilation issues]]
+  * [[Migrating Plugins from 3.4.5 to 3.5.4]]
 * [[Version Compatibility]]
