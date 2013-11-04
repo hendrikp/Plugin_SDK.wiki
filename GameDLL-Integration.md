@@ -14,8 +14,8 @@ git clone https://github.com/hendrikp/Plugin_SDK.git
 
 Compiler Settings
 -----------------
-* Open the Solution CryEngine_GameCodeOnly.sln
-* Open CryGame/CryGameSDK Properties
+* Open the Solution ```CryEngine_GameCodeOnly.sln```
+* Open ```CryGameSDK``` Properties
 * Set the Dropdowns to All Configurations, All Platforms
 * Add to C/C++ -> General -> Additional Include Directories:
 
@@ -27,8 +27,8 @@ Compiler Settings
 
 Modify CryEngine GameDLL Source Files
 -------------------------------------
-* Inside the CryGame/CryGameSDK project (Solution Explorer)
-  open the following file: **"Startup Files / GameStartup.cpp"**
+* Inside the ```CryGameSDK``` project (Solution Explorer)
+  open the following file: ```Startup Files / GameStartup.cpp```
 * Add behind the existing includes the following:
 
 ```C++
@@ -51,8 +51,8 @@ PluginManager::InitPluginsLast();
 return pOut; // <--
 ```
 
-* Inside the CryGame/CryGameSDK project (Solution Explorer)
-  open the following file: **"Game Files / Game.cpp"** 
+* Inside the ```CryGameSDK``` project (Solution Explorer)
+  open the following file: ```Game Files / Game.cpp```
 * Add behind the existing includes the following:
 
 ```C++
