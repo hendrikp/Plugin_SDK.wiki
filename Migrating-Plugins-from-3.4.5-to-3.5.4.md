@@ -1,5 +1,5 @@
 ### General
-In general make sure to use the latest Plugin SDK version. Some of the CryEngine CryCommon APIs changed, i can't explain all those changes here. This is a guide focusing on the plugin related changes.
+In general make sure to use the latest Plugin SDK version. Some of the CryEngine CryCommon APIs changed, i can't explain all those changes here. This is a guide focusing on the plugin related changes you might run into.
 * **follow the _updated_ [[GameDLL Integration]] Guide**
 * The Plugin SDK supports backward compatibility so if you want to use the same sourcecode of your plugins also in old versions of CryEngine be sure to use the ```CDK_VERSION``` definition. This is achieved through the Plugin SDK header file ```CDKVersion.h``` that will be included automatically in all plugins.
 ```C++
