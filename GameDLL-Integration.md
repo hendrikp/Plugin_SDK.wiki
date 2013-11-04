@@ -7,7 +7,6 @@ Repository Setup
 * Clone the repository to your local machine to your Code directory e.g. ```C:\CryENGINE_PC_vX.X.X\Code```.
 * Use a github UI version like [Github for Windows](http://windows.github.com/)
 * or if you already have git installed
-
 ```
 git clone https://github.com/hendrikp/Plugin_SDK.git
 ```
@@ -18,7 +17,6 @@ Compiler Settings
 * Open ```CryGameSDK``` Properties
 * Set the Dropdowns to All Configurations, All Platforms
 * Add to C/C++ -> General -> Additional Include Directories:
-
 ```
 ;$(SolutionDir)..\Plugin_SDK\inc
 ```
@@ -30,14 +28,12 @@ Modify CryEngine GameDLL Source Files
 * Inside the ```CryGameSDK``` project (Solution Explorer)
   open the following file: ```Startup Files / GameStartup.cpp```
 * Add behind the existing includes the following:
-
 ```C++
 #include <IPluginManager_impl.h>
 ```
 
 * Find the function CGameStartup::Init
 * Add in the middle of the function (before ```if (!m_pFramework->CompleteInit())```) the following:
-
 ```C++
 PluginManager::InitPluginManager(startupParams);
 PluginManager::InitPluginsBeforeFramework();
@@ -50,7 +46,6 @@ if (!m_pFramework->CompleteInit())// <--
 ```
 
 * Add at the end of the function (before ```return pOut;```) the following:
-
 ```C++
 PluginManager::InitPluginsLast();
 return pOut; // <--
@@ -59,14 +54,12 @@ return pOut; // <--
 * Inside the ```CryGameSDK``` project (Solution Explorer)
   open the following file: ```Game Files / Game.cpp```
 * Add behind the existing includes the following:
-
 ```C++
 #include <IPluginManager_impl.h>
 ```
 
 * Find the function CGame::RegisterGameFlowNodes
 * Add at the end of the function the following:
-
 ```C++
     PluginManager::RegisterPluginFlownodes();
 } // <--
