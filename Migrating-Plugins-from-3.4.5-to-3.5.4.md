@@ -36,4 +36,4 @@ Make sure of the following:
 * check if gEnv and all used pointer are valid
 * release all listeners you registered
 * release all plugins you are using with your plugin
-* follow the updated GameDll Integration Guide
+* **follow the _updated_ GameDll Integration Guide**
