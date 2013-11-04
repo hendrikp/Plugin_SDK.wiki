@@ -69,4 +69,6 @@ return pOut; // <--
 
 Optional Steps
 --------------
-* If you want to use the WinProc Injector to query or block window messages the game receives follow this guide: [[GameDLL Integration Winproc Injector]] (atm no plugin is using this, but its integrated in the prebuilt version)
+* If you want to use the WinProc Injector to query or block window messages the game receives follow this guide:
+
+[[GameDLL Integration Winproc Injector]] (atm no plugin is using this, but its integrated in the prebuilt version)
