@@ -36,12 +36,17 @@ Modify CryEngine GameDLL Source Files
 ```
 
 * Find the function CGameStartup::Init
-* Add in the middle of the function (before ```REGISTER_COMMAND("g_loadMod", RequestLoadMod,VF_NULL,"");```) the following:
+* Add in the middle of the function (before ```if (!m_pFramework->CompleteInit())```) the following:
 
 ```C++
 PluginManager::InitPluginManager(startupParams);
 PluginManager::InitPluginsBeforeFramework();
-REGISTER_COMMAND("g_loadMod", RequestLoadMod,VF_NULL,""); // <--
+
+if (!m_pFramework->CompleteInit())// <--
+{
+	pOut->Shutdown();
+	return 0;
+} 
 ```
 
 * Add at the end of the function (before ```return pOut;```) the following:
