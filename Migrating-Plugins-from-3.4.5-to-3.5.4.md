@@ -11,6 +11,7 @@ In general make sure to use the latest Plugin SDK version. Some of the CryEngine
 ```
 
 ### MAX_PLAYER_LIMIT Error:
+Fully backward compatible fix:
 * Search in all your header/source files where ```Game.h``` or ```G2FlowBaseNode.h``` is included.
 * Make sure to move your plugin header include in front of the original include:
 ```C++
@@ -34,11 +35,12 @@ In general make sure to use the latest Plugin SDK version. Some of the CryEngine
 * After that the error should disappear or you forgot a file
 
 ### pGameFramework Error:
+Fully backward compatible fix:
 * For conditions replace with ```gEnv->pGame && gEnv->pGame->GetIGameFramework()```
 * For assignments replace with ```gEnv->pGame ? gEnv->pGame->GetIGameFramework() : NULL```
 
 ### Unload Crash
-Make sure of the following:
+Fully backward compatible fix, make sure of the following:
 * implement ```Release()``` and ```RegisterTypes()``` unregistering
 * check if gEnv and all used pointer are valid
 * release all listeners you registered
