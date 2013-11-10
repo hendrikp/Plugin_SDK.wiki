@@ -1,4 +1,4 @@
-C++ Integration
+C++ Integration (3.5.X)
 ===============
 Follow these steps to integrate the Plugin SDK into your GameDLL.
 
