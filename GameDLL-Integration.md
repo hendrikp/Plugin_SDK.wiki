@@ -33,16 +33,11 @@ Modify CryEngine GameDLL Source Files
 ```
 
 * Find the function ```CGameStartup::Init```
-* Add in the middle of the function (before ```if (!m_pFramework->CompleteInit())```) the following:
+* Add in the middle of the function (after ```InlineInitializationProcessing("CGameStartup::Init LoadLocalizationData");```) the following:
 ```C++
-PluginManager::InitPluginManager(startupParams);
-PluginManager::InitPluginsBeforeFramework();
+InlineInitializationProcessing("CGameStartup::Init LoadLocalizationData"); // <--
 
-if (!m_pFramework->CompleteInit())// <--
-{
-	pOut->Shutdown();
-	return 0;
-} 
+PluginManager::RememberStartupParams(startupParams);
 ```
 
 * Add at the end of the function (before ```return pOut;```) the following:
@@ -63,6 +58,15 @@ return pOut; // <--
 ```C++
     PluginManager::RegisterPluginFlownodes();
 } // <--
+```
+
+* Find the function ```CGame::Init(IGameFramework *pFramework)```
+* Add in the middle of the function (after ```RegisterGameObjectEvents();```) the following:
+```C++
+    RegisterGameObjectEvents(); // <--
+
+    PluginManager::InitPluginManager();
+    PluginManager::InitPluginsBeforeFramework();
 ```
 
 Optional Steps
