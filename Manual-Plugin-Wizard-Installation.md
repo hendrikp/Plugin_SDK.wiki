@@ -1,8 +1,14 @@
 An installer is also available, but if you run into problems follow these steps.
 
+Visual Studio 2012
+------------------
+* Copy first the files from the vc10 directory then replace them with the files from the vc12 directory
+* Copy the 3 files to ```Documents\Visual Studio 2012\Wizards\PluginWizard```
+* Then proceed with the vc10 guide
+
 Visual Studio 2010
 ------------------
-* Copy the following 3 files to "Documents\Visual Studio 2010\Wizards\PluginWizard"
+* Copy the following 3 files to ```Documents\Visual Studio 2010\Wizards\PluginWizard```
   * PluginWizard.vsz
   * PluginWizard.vsdir
   * PluginWizard.ico
@@ -16,8 +22,4 @@ Visual Studio 2010
 * The Wizard should now work, please note the following things (otherwise the wizard won't work)
   * the project name shouldn't contain "Plugin" as this will be added automatically
   * untick the checkbox to create solution directory
-  * only create projects in the Code directory e.g. "C:\cryengine3_3.4.0\Code"
-
-Visual Studio 2012
-------------------
-For now create the Project in Visual Studio 2010 and then update it.
+  * only create projects in the Code directory e.g. ```C:\cryengine3_3.4.0\Code```
