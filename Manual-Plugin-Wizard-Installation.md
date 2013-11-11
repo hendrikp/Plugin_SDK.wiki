@@ -4,7 +4,7 @@ Visual Studio 2012
 ------------------
 * Copy first the files from the vc10 directory then replace them with the files from the vc12 directory
 * Copy the 3 files to ```Documents\Visual Studio 2012\Wizards\PluginWizard```
-* Then proceed with the vc10 guide
+* Then proceed with the Visual Studio 2010 guide
 
 Visual Studio 2010
 ------------------
