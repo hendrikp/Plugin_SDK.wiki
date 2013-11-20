@@ -1,5 +1,10 @@
 An installer is also available, but if you run into problems follow these steps.
 
+Visual Studio 2013
+------------------
+* Copy first the files from the vc10 directory then replace them with the files from the vc13 directory
+* Then proceed with the Visual Studio 2010 guide (copy the 3 files to ```Documents\Visual Studio 2013\Wizards\PluginWizard``` instead of the VC2010 path)
+
 Visual Studio 2012
 ------------------
 * Copy first the files from the vc10 directory then replace them with the files from the vc12 directory
