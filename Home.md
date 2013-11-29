@@ -11,6 +11,9 @@ Download
 Available Plugins
 -----------------
 * [Plugin_Videoplayer](https://github.com/hendrikp/Plugin_Videoplayer) - Videoplayer for 2D screen and 3D objects using WebM format
+* [Plugin_Shroud](https://github.com/xulture/Plugin_Shroud) - Cloth simulation plugin for [Shroud by CloakWorks](http://www.cloak-works.com)
+* [Blue's OculusRift_Plugin](http://www.crydev.net/viewtopic.php?f=311&t=118395) - Support for Headtracking, barrel distortion
+* [CryVR - Wii Devices](https://github.com/lefevren/Plugin_WiiDevices) - Support for Wiimote / motion plus, Nunchuk, Balance Board, Classic and Guitar Hero controller
 * [Plugin_OSC](https://github.com/hendrikp/Plugin_OSC) - [Open Sound Control](http://opensoundcontrol.org/) protocol support for integrating external applications / sound hardware
 * [Plugin_Flite](https://github.com/hendrikp/Plugin_Flite) - Provides Speech synthesis/Lipsync
 * [Plugin_Animation](https://github.com/hendrikp/Plugin_Animation) - Provides Bone Control/Morph Control/Lipsync
@@ -18,9 +21,8 @@ Available Plugins
 * [Plugin_Crash](https://github.com/hendrikp/Plugin_Crash) - Crashes the process and serves as sample plugin
 * [Plugin_Joystick](https://github.com/hendrikp/Plugin_Joystick) - Adds Joystick as Flownode Input node - Ported from FGPS
 * [Plugin_VariousStuff](https://github.com/hendrikp/Plugin_VariousStuff) - Various Stuff from Tutorial Series (ValueChannel, ValueTransform, TCP)
-* [Plugin_Shroud](https://github.com/xulture/Plugin_Shroud) - Cloth simulation plugin for [Shroud by CloakWorks](http://www.cloak-works.com)
 * [CryServer](http://www.crydev.net/viewtopic.php?f=311&t=116799) - MySQL, CURL integration
-* [Blue's OculusRift_Plugin](http://www.crydev.net/viewtopic.php?f=311&t=118395) - Support for Headtracking, barrel distortion
+
 
 If you miss a Flownode from FGPS in this list then it is probably already in the normal CryEngine, if not then it can be ported easily using the Plugin SDK.
 
