@@ -20,6 +20,7 @@ Available Plugins
 * [Plugin_VariousStuff](https://github.com/hendrikp/Plugin_VariousStuff) - Various Stuff from Tutorial Series (ValueChannel, ValueTransform, TCP)
 * [Plugin_Shroud](https://github.com/xulture/Plugin_Shroud) - Cloth simulation plugin for [Shroud by CloakWorks](http://www.cloak-works.com)
 * [CryServer](http://www.crydev.net/viewtopic.php?f=311&t=116799) - MySQL, CURL integration
+* [Blue's OculusRift_Plugin](http://www.crydev.net/viewtopic.php?f=311&t=118395) - Support for Headtracking, barrel distortion
 
 If you miss a Flownode from FGPS in this list then it is probably already in the normal CryEngine, if not then it can be ported easily using the Plugin SDK.
 
@@ -31,7 +32,6 @@ Work in Progress Plugins
 * [Plugin_Camera](https://github.com/hendrikp/Plugin_Camera) - Advanced configurable camera system (Third Person, Stategy/Top, Side-Scroller, Static, whatever)
 * [CryMono](http://crymono.inkdev.net/) - Brings the power of .NET into the world of CryEngine
 * [AwesomiumForCryEngine3](https://github.com/darman96/AwesomiumForCryEngine3) - Create HTML5 UIs or simply surf the web ingame
-* [Blue's OculusRift_Plugin](http://www.crydev.net/viewtopic.php?f=311&t=118395) - Support for Headtracking, barrel distortion
 * [batigol's OculusRift_Plugin](http://www.crydev.net/viewtopic.php?f=311&t=113549) - Support for Headtracking
 
 Those plugins require additional work and are either not released as binary or require further configuration in the form of source code modifications.
