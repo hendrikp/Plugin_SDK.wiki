@@ -33,9 +33,8 @@ public: // <--
 	IBasicEventListener::EAction ProcessMessage(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam);
 private: // <--
 #endif
-
-* Please note that the WIN32 part is basically a check if were building on Windows not if were using 64bit. (64bit will work)
 ```
+* Please note that the WIN32 part is basically a check if were building on Windows not if were using 64bit. (64bit will work)
 
 ### FreeSDK 3.4.5
 * Inside the CryGame project (Solution Explorer)
