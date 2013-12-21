@@ -33,6 +33,7 @@ If you developed a new Plugin or are in the progress of creating one then let me
 Work in Progress Plugins
 ------------------------
 * [CryMono](http://crymono.inkdev.net/) - Brings the power of .NET into the world of CryEngine
+* [MumbleLink](http://www.crydev.net/viewtopic.php?f=314&t=119172) - VoIP using 3D positional player data
 * [AwesomiumForCryEngine3](https://github.com/darman96/AwesomiumForCryEngine3) - Create HTML5 UIs or simply surf the web ingame
 * [batigol's OculusRift_Plugin](http://www.crydev.net/viewtopic.php?f=311&t=113549) - Support for Headtracking
 
