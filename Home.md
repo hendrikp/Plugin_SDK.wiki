@@ -24,7 +24,6 @@ Available Plugins
 * [Plugin_Joystick](https://github.com/hendrikp/Plugin_Joystick) - Adds Joystick as Flownode Input node - Ported from FGPS
 * [Plugin_VariousStuff](https://github.com/hendrikp/Plugin_VariousStuff) - Various Stuff from Tutorial Series (ValueChannel, ValueTransform, TCP)
 * [Plugin_Camera](https://github.com/hendrikp/Plugin_Camera) - Advanced configurable camera system (Third Person, Stategy/Top, Side-Scroller, Static, whatever)
-* [CryServer](http://www.crydev.net/viewtopic.php?f=311&t=116799) - MySQL, CURL integration
 
 If you miss a Flownode from FGPS in this list then it is probably already in the normal CryEngine, if not then it can be ported easily using the Plugin SDK.
 
@@ -35,6 +34,7 @@ Work in Progress Plugins
 * [CryMono](http://crymono.inkdev.net/) - Brings the power of .NET into the world of CryEngine
 * [MumbleLink](http://www.crydev.net/viewtopic.php?f=314&t=119172) - VoIP using 3D positional player data
 * [AwesomiumForCryEngine3](https://github.com/darman96/AwesomiumForCryEngine3) - Create HTML5 UIs or simply surf the web ingame
+* [CryServer](http://www.crydev.net/viewtopic.php?f=311&t=116799) - MySQL, CURL integration
 
 Those plugins require additional work and are either not released as binary or require further configuration in the form of source code modifications.
 
