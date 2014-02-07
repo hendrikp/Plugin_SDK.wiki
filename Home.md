@@ -43,7 +43,6 @@ More cool CryEngine projects
 ----------------------------
 * [CryBlend](https://github.com/travnick/CryBlend) - Blender Exporter
 * [SoftCry](https://github.com/Schlechtwetterfront/softcry) - Softimage Exporter
-* [Oohh](https://github.com/CapsAdmin/oohh) - Advanced Lua scripting, featuring various builtin libraries (like Garry's Mod)
 * [Minimal CryGame.dll](https://code.google.com/p/bare-minimum-cryengine3) - Minimal CryGame implementation
 * [Toolbox](https://github.com/inkdev/Toolbox) - Custom Sandbox Editor
 
