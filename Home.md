@@ -32,8 +32,9 @@ If you developed a new Plugin or are in the progress of creating one then let me
 Work in Progress Plugins
 ------------------------
 * [CryMono](http://crymono.inkdev.net/) - Brings the power of .NET into the world of CryEngine
+* [AwesomiumCE3](http://github.com/kidovate/AwesomiumCE3) - Create HTML5 UIs or simply surf the web ingame
 * [MumbleLink](http://www.crydev.net/viewtopic.php?f=314&t=119172) - VoIP using 3D positional player data
-* [AwesomiumForCryEngine3](https://github.com/darman96/AwesomiumForCryEngine3) - Create HTML5 UIs or simply surf the web ingame
+* [AwesomiumForCryEngine3](https://github.com/darman96/AwesomiumForCryEngine3)
 * [CryServer](http://www.crydev.net/viewtopic.php?f=311&t=116799) - MySQL, CURL integration
 
 Those plugins require additional work and are either not released as binary or require further configuration in the form of source code modifications.
