@@ -10,7 +10,7 @@ Download
 
 Available Plugins
 -----------------
-* [Plugin_Videoplayer](https://github.com/hendrikp/Plugin_Videoplayer) - Videoplayer for 2D screen and 3D objects using WebM format
+* [Plugin_Videoplayer](https://bitbucket.org/hendrikp/plugin_videoplayer/wiki/Home) - Videoplayer for 2D screen and 3D objects using WebM format
 * [Plugin_Shroud](https://github.com/xulture/Plugin_Shroud) - Cloth simulation plugin for [Shroud by CloakWorks](http://www.cloak-works.com)
 * [CoherentUI](https://github.com/CoherentLabs/CoherentUI_CryEngine3) - User Interface middleware for games (Game developers and UI artists can use standard modern HTML, CSS, and JavaScript to create game interface and interaction) from [Coherent Labs](http://coherent-labs.com/)
 * [Blue's OculusRift_Plugin](http://www.crydev.net/viewtopic.php?f=311&t=118395) - Support for Headtracking, barrel distortion
@@ -19,7 +19,7 @@ Available Plugins
 * [Plugin_OSC](https://github.com/hendrikp/Plugin_OSC) - [Open Sound Control](http://opensoundcontrol.org/) protocol support for integrating external applications / sound hardware
 * [Plugin_Flite](https://github.com/hendrikp/Plugin_Flite) - Provides Speech synthesis/Lipsync
 * [Plugin_Animation](https://github.com/hendrikp/Plugin_Animation) - Provides Bone Control/Morph Control/Lipsync
-* [Plugin_D3D](https://github.com/hendrikp/Plugin_D3D) - Exposes Direct3D 9 and 11 functionality, also access to the renderthread
+* Plugin_D3D - Contact me when interested
 * [Plugin_Crash](https://github.com/hendrikp/Plugin_Crash) - Crashes the process and serves as sample plugin
 * [Plugin_Joystick](https://github.com/hendrikp/Plugin_Joystick) - Adds Joystick as Flownode Input node - Ported from FGPS
 * [Plugin_VariousStuff](https://github.com/hendrikp/Plugin_VariousStuff) - Various Stuff from Tutorial Series (ValueChannel, ValueTransform, TCP)
