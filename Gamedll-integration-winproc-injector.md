@@ -1,4 +1,4 @@
-### FreeSDK >3.5.4
+### FreeSDK >3.5.4 and EaaS > 3.6
 * Inside the ```CryGameSDK``` project (Solution Explorer)
   open the following file: ```Startup Files / GameStartup.cpp```
 
