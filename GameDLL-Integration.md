@@ -16,7 +16,7 @@ Compiler Settings
 * Open the Solution ```CryEngine_GameCodeOnly.sln```
 * Open ```CryGameSDK``` Properties
 * Set the Dropdowns to All Configurations, All Platforms
-* Add to C/C++ -> General -> Additional Include Directories:
+* Add to C/C++ -> General -> Additional Include Directories **(Important to add it as last directory)**:
 ```
 ;$(SolutionDir)..\Plugin_SDK\inc
 ```
