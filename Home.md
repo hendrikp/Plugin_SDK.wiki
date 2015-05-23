@@ -10,7 +10,7 @@ Download
 
 Available Plugins
 -----------------
-* [Plugin_Videoplayer](https://bitbucket.org/hendrikp/plugin_videoplayer/wiki/Home) - Videoplayer for 2D screen and 3D objects using WebM format
+* [Plugin_Videoplayer](https://bitbucket.org/hendrikp/plugin_videoplayer/wiki/Home) - Videoplayer for 2D screen and 3D objects using WebM format - Contact me when interested
 * [Plugin_Shroud](https://github.com/xulture/Plugin_Shroud) - Cloth simulation plugin for [Shroud by CloakWorks](http://www.cloak-works.com)
 * [CoherentUI](https://github.com/CoherentLabs/CoherentUI_CryEngine3) - User Interface middleware for games (Game developers and UI artists can use standard modern HTML, CSS, and JavaScript to create game interface and interaction) from [Coherent Labs](http://coherent-labs.com/)
 * [Blue's OculusRift_Plugin](http://www.crydev.net/viewtopic.php?f=311&t=118395) - Support for Headtracking, barrel distortion
