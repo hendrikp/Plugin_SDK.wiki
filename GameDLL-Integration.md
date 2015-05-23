@@ -4,7 +4,7 @@ Follow these steps to integrate the Plugin SDK into your GameDLL.
 
 Repository Setup
 ----------------
-* Clone the repository to your local machine to your Code directory e.g. ```C:\CryENGINE_PC_vX.X.X\Code``` or ```C:\Program Files (x86)\Steam\steamapps\common\CRYENGINE\Code``` (when using EaaS).
+* Clone the repository to your local machine to your Code directory e.g. ```C:\CryENGINE_PC_vX.X.X\Code``` or ```C:\Program_Files_(x86)\Steam\steamapps\common\CRYENGINE\Code``` (when using EaaS).
 * Use a github UI version like [Github for Windows](http://windows.github.com/) or the VS2013 integration
 * or if you already have git installed
 ```
