@@ -69,7 +69,10 @@ return pOut; // <--
     PluginManager::InitPluginsBeforeFramework();
 ```
 
-Optional Steps
+Attention:
+--------------
+You already downloaded the latest Plugin_SDK version during repository setup. Now you need to build it once before building the CryGameSDK project. Open an additional visual studio and build the Plugin_SDK project once, after this you can now build the CryGameSDK without errors. (This requires the CrySystem.dll to be in the correct relative directory to the Plugin SDK, If you have renamed/moved your Gamefolders etc. it will not work and the build scripts will need to be adjusted manually)
+
 --------------
 At this point no plugin is using this, but its integrated in the prebuilt version:
 
