@@ -1,6 +1,8 @@
 C++ Integration (3.8.x)
 ===============
-Follow these steps to integrate the Plugin SDK into your GameDLL.
+Follow these steps to integrate the Plugin SDK into your GameDLL / WAF project.
+
+Please note the Plugin SDK is not using the WAF build system and is instead loaded as dynamic link library at runtime.
 
 Repository Setup
 ----------------
@@ -22,7 +24,10 @@ includes      = [ '.', Path('Code/CryEngine/CryAction'),
 ```C++
 Path('Code/Plugin_SDK/inc'),
 ```
-* 
+* Start ```CRYENGINE\cry_waf.exe```
+* Regenerate the ```Visual Studio Solution``` as well as the ```Uber Files```
+* Exit CryWaf
+* Open the solution ```CRYENGINE\Solutions\CRYENGINE.sln```
 
 Modify CryEngine GameDLL Source Files
 -------------------------------------
