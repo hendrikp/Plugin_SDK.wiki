@@ -20,7 +20,7 @@ Compiler Settings / WAF
 ```C++
 includes      = [ '.', Path('Code/CryEngine/CryAction'), 
 ```
-* Add
+* Add inline
 ```C++
 Path('Code/Plugin_SDK/inc'),
 ```
