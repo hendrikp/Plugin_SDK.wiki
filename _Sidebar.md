@@ -7,6 +7,7 @@ Tutorials
 ---------
 * [[GameDLL Integration]]
   * [[3.4.X Version]]
+  * [[3.5.X-3.6.X Version]]
 * [[Manual Plugin Wizard Installation]]
 * [[Creating a new Plugin]]
 * [[Plugin Dependencies]]
