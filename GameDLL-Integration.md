@@ -24,6 +24,7 @@ includes      = [ '.', Path('Code/CryEngine/CryAction'),
 ```C++
 Path('Code/Plugin_SDK/inc'),
 ```
+* Save and Close the file
 * Start ```CRYENGINE\cry_waf.exe```
 * Regenerate the ```Visual Studio Solution``` as well as the ```Uber Files```
 * Exit CryWaf
