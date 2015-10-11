@@ -1,4 +1,4 @@
-C++ Integration (3.5.x-3.6.x)
+C++ Integration (3.8.x)
 ===============
 Follow these steps to integrate the Plugin SDK into your GameDLL.
 
@@ -11,17 +11,18 @@ Repository Setup
 git clone https://github.com/hendrikp/Plugin_SDK.git
 ```
 
-Compiler Settings
------------------
-* Open the Solution ```CryEngine_GameCodeOnly.sln```
-* Open ```CryGameSDK``` Properties
-* Set the Dropdowns to All Configurations, All Platforms
-* Add to C/C++ -> General -> Additional Include Directories **(Important to add it as last directory)**:
+Compiler Settings / WAF
+-----------------------
+* Open the File ```CRYENGINE\Code\GameSDK\GameDll\wscript``` with a text editor
+* After
+```C++
+includes      = [ '.', Path('Code/CryEngine/CryAction'), 
 ```
-;$(SolutionDir)..\Plugin_SDK\inc
+* Add
+```C++
+Path('Code/Plugin_SDK/inc'),
 ```
-
-* Apply those properties and close the dialog
+* 
 
 Modify CryEngine GameDLL Source Files
 -------------------------------------
@@ -72,8 +73,3 @@ return pOut; // <--
 Attention:
 --------------
 You already downloaded the latest Plugin_SDK version during repository setup. Now you need to build it once before building the CryGameSDK project. Open an additional visual studio and build the Plugin_SDK project once, after this you can now build the CryGameSDK without errors. (This requires the CrySystem.dll to be in the correct relative directory to the Plugin SDK, If you have renamed/moved your Gamefolders etc. it will not work and the build scripts will need to be adjusted manually)
-
---------------
-At this point no plugin is using this, but its integrated in the prebuilt version:
-
-* If you want to use the WinProc Injector to query or block window messages the game receives follow this guide: [[GameDLL Integration Winproc Injector]]
